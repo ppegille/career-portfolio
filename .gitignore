@@ -1,0 +1,63 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dependency and build outputs
+node_modules/
+.next/
+.open-next/
+out/
+dist/
+build/
+coverage/
+.turbo/
+.vercel/
+.wrangler/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.venv_*/
+venv/
+
+# Data, models, and generated reports
+data/
+dataset/
+datasets/
+models/
+checkpoints/
+artifacts/
+deployments/
+*.safetensors
+*.pth
+*.pt
+*.onnx
+*.ckpt
+*.pkl
+*.joblib
+
+# Large archives and office-generated binaries
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.docx
+*.pptx
+*.xlsx
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
